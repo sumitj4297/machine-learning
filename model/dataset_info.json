@@ -1,0 +1,30 @@
+{
+  "name": "UCI Online Shoppers Purchasing Intention Dataset",
+  "source": "https://archive.ics.uci.edu/dataset/468/online-shoppers-purchasing-intention-dataset",
+  "total_instances": 12330,
+  "num_features": 17,
+  "features": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "target": "Binary: Purchase (Revenue=True) vs No Purchase (Revenue=False)",
+  "class_distribution": {
+    "No Purchase (0)": 10422,
+    "Purchase (1)": 1908
+  }
+}
